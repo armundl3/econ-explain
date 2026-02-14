@@ -1,0 +1,47 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*$py.class
+
+# Virtual environments
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+.venv*/
+venv/
+ENV/
+
+# Build/distribution artifacts
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Coverage/test artifacts
+.env
+coverage.xml
+htmlcov/
+.coverage
+.coverage.*
+.hypothesis/
+
+# Local env and secrets
+.env.*
+!.env.example
+
+# Runtime data/logs
+*.log
+*.sqlite3
+*.db
+
+# IDE/editor
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db

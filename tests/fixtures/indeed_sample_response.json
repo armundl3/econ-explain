@@ -1,0 +1,12 @@
+{
+  "status": "ok",
+  "series": [
+    {
+      "series_id": "us_job_postings",
+      "data": [
+        {"date": "2026-01-31", "value": 97.2},
+        {"date": "2026-02-07", "value": 96.9}
+      ]
+    }
+  ]
+}

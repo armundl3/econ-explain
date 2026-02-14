@@ -1,0 +1,35 @@
+{
+  "status": "REQUEST_SUCCEEDED",
+  "responseTime": 12,
+  "message": [],
+  "Results": {
+    "series": [
+      {
+        "seriesID": "LNS14000000",
+        "data": [
+          {
+            "year": "2025",
+            "period": "M12",
+            "periodName": "December",
+            "latest": "true",
+            "value": "4.1"
+          },
+          {
+            "year": "2025",
+            "period": "M11",
+            "periodName": "November",
+            "latest": "false",
+            "value": "4.0"
+          },
+          {
+            "year": "2025",
+            "period": "M13",
+            "periodName": "Annual",
+            "latest": "false",
+            "value": "4.1"
+          }
+        ]
+      }
+    ]
+  }
+}
